@@ -114,6 +114,8 @@ I’m a **competitive programmer by passion** and an Electronics Engineering und
 
 <div align="center">
   <p><em>"It's not who I am underneath, but what I build that defines me."</em> 🦇</p>
-  <img src="https://count.getloli.com/@Master-Bruce-Wayne?theme=moebooru&num=590" alt="Views" />
+  <img src="https://img.shields.io/badge/Previous_Views-600%2B-00c7b7?style=for-the-badge&labelColor=011627" alt="600+ previous views" />
+  <br/>
+  <img src="https://count.getloli.com/@Master-Bruce-Wayne?theme=moebooru" alt="Live Views" />
   <img src="https://komarev.com/ghpvc/?username=Master-Bruce-Wayne&amp;style=pixel" alt="" width="1" height="1" />
 </div>
